@@ -38,6 +38,6 @@
 ## 254r ##
 - hard copy: yes
 - Iliad text XML: yes
-- indexing
-- Scholia XML: 
-- validation:
+- indexing: yes
+- Scholia XML: replacement page
+- validation: 2 pending errors
