@@ -1,19 +1,31 @@
 # Progress #
 
 ## 251v ##
-- hard copy
-- Iliad text XML
+- hard copy: yes
+- Iliad text XML: yes
 - indexing
 - Scholia XML
 
 ## 252r ##
-- hard copy
-- Iliad text XML
+- hard copy: yes
+- Iliad text XML: yes
 - indexing
 - Scholia XML
 
 ## 252v ##
+- hard copy: yes
+- Iliad text XML: yes
+- indexing
+- Scholia XML
 
 ## 253r ##
+- hard copy: yes
+- Iliad text XML: yes
+- indexing
+- Scholia XML
 
 ## 254r ##
+- hard copy: yes
+- Iliad text XML: yes
+- indexing
+- Scholia XML
