@@ -19,7 +19,7 @@
 - Iliad text XML: yes
 - indexing: yes
 - Scholia XML: yes
-- validation: 15 pending errors
+- validation: yes
 
 ## 253r ##
 - hard copy: yes
