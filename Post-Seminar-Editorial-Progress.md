@@ -11,7 +11,7 @@
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
-- Scholia XML: 1 unedited interlinear; 3 unedited intermarginal; 3 unedited interior
+- Scholia XML: yes
 - validation:
 
 ## 252v ##
