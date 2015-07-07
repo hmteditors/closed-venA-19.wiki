@@ -12,7 +12,7 @@
 - Iliad text XML: yes
 - indexing: yes
 - Scholia XML: yes
-- validation:
+- validation: yes
 
 ## 252v ##
 - hard copy: yes
