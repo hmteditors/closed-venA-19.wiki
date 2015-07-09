@@ -32,7 +32,7 @@
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
-- Scholia XML: main scholia incomplete; 4 intermarginals (need a look through); 4 interiors (need a look through)
+- Scholia XML: main scholia incomplete; 
 - validation:
 
 ## 254r REPLACEMENT ##
