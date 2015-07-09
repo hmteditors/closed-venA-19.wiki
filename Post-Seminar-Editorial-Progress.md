@@ -40,7 +40,7 @@
 - Iliad text XML: yes
 - indexing: yes
 - Scholia XML: replacement page
-- validation: 2 pending errors
+- validation: 1 deadend, submitted to archive
 
 ## 254v REPLACEMENT ##
 - hard copy: yes
