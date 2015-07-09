@@ -25,8 +25,8 @@
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
-- Scholia XML: main scholia incomplete; 7 unedited interior scholia
-- validation:
+- Scholia XML: yes
+- validation: yes
 
 ## 253v ##
 - hard copy: yes
