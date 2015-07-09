@@ -44,77 +44,77 @@
 
 ## 254v REPLACEMENT ##
 - hard copy: yes
-- Iliad text XML
+- Iliad text XML:
 - indexing: yes
-- Scholia XML:
+- Scholia XML: replacement page
 - validation: 
 
 ## 255r REPLACEMENT ##
 - hard copy: yes
-- Iliad text XML
+- Iliad text XML:
 - indexing: yes
-- Scholia XML:
+- Scholia XML: replacement page
 - validation: 
 
 ## 255v REPLACEMENT ##
 - hard copy: yes
-- Iliad text XML
+- Iliad text XML:
 - indexing: yes
-- Scholia XML:
+- Scholia XML: replacement page
 - validation: 
 
 ## 256r REPLACEMENT ##
 - hard copy: yes
-- Iliad text XML
+- Iliad text XML:
 - indexing: yes
-- Scholia XML:
+- Scholia XML: replacement page
 - validation: 
 
 ## 256v REPLACEMENT ##
 - hard copy: yes
-- Iliad text XML
+- Iliad text XML:
 - indexing: yes
-- Scholia XML:
+- Scholia XML: replacement page
 - validation: 
 
 ## 257r REPLACEMENT ##
 - hard copy: yes
-- Iliad text XML
+- Iliad text XML:
 - indexing: yes
-- Scholia XML:
+- Scholia XML: replacement page
 - validation: 
 
 ## 257v REPLACEMENT ##
 - hard copy: yes
-- Iliad text XML
+- Iliad text XML: 
 - indexing: yes
-- Scholia XML:
+- Scholia XML: replacement page
 - validation: 
 
 ## 258r ##
 - hard copy: yes
-- Iliad text XML
+- Iliad text XML:
 - indexing: yes
-- Scholia XML:
+- Scholia XML: 
 - validation: 
 
 ## 258v ##
 - hard copy: yes
-- Iliad text XML
+- Iliad text XML:
 - indexing: yes
 - Scholia XML:
 - validation: 
 
 ## 259r ##
 - hard copy: yes
-- Iliad text XML
+- Iliad text XML:
 - indexing: yes
 - Scholia XML:
 - validation: 
 
 ## 259v ##
 - hard copy: yes
-- Iliad text XML
+- Iliad text XML:
 - indexing: yes
 - Scholia XML:
 - validation: 
