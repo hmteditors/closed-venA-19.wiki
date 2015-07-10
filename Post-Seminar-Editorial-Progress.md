@@ -32,7 +32,7 @@
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
-- Scholia XML: main scholia incomplete; 
+- Scholia XML: yes 
 - validation:
 
 ## 254r REPLACEMENT ##
