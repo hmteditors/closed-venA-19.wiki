@@ -65,7 +65,7 @@
 
 ## 256r REPLACEMENT ##
 - hard copy: yes
-- Iliad text XML:
+- Iliad text XML: yes
 - indexing: yes
 - Scholia XML: replacement page
 - validation: 
@@ -116,5 +116,5 @@
 - hard copy: yes
 - Iliad text XML:
 - indexing: yes
-- Scholia XML:
+- Scholia XML: yes
 - validation: 
