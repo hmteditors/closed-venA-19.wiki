@@ -109,7 +109,7 @@
 - hard copy: yes
 - Iliad text XML:
 - indexing: yes
-- Scholia XML: through hc_12 of main scholia. 
+- Scholia XML: yes 
 - validation: 
 
 ## 259v ##
