@@ -86,35 +86,35 @@
 
 ## 257v REPLACEMENT ##
 - hard copy: yes
-- Iliad text XML: 
+- Iliad text XML: yes
 - indexing: yes
 - Scholia XML: replacement page
 - validation: 
 
 ## 258r ##
 - hard copy: yes
-- Iliad text XML:
+- Iliad text XML: yes
 - indexing: yes
 - Scholia XML: yes
 - validation: 
 
 ## 258v ##
 - hard copy: yes
-- Iliad text XML:
+- Iliad text XML: yes
 - indexing: yes
 - Scholia XML: yes
 - validation: 
 
 ## 259r ##
 - hard copy: yes
-- Iliad text XML:
+- Iliad text XML: yes
 - indexing: yes
 - Scholia XML: yes 
 - validation: 
 
 ## 259v ##
 - hard copy: yes
-- Iliad text XML:
+- Iliad text XML: yes
 - indexing: yes
 - Scholia XML: yes
 - validation: 
