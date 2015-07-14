@@ -1,27 +1,27 @@
 # Progress #
 
-## 251v ##
+## ~~251v~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
 - Scholia XML: yes
 - validation: 2 lexmapping, 2 deadends
 
-## 252r ##
+## ~~252r~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
 - Scholia XML: yes
 - validation: yes
 
-## 252v ##
+## ~~252v~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
 - Scholia XML: yes
 - validation: yes
 
-## 253r ##
+## ~~253r~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
@@ -35,7 +35,7 @@
 - Scholia XML: yes 
 - validation:
 
-## 254r REPLACEMENT ##
+## ~~254r REPLACEMENT~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
