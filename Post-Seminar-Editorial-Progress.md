@@ -28,7 +28,7 @@
 - Scholia XML: yes
 - validation: yes
 
-## 253v ##
+## ~~253v~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
@@ -42,14 +42,14 @@
 - Scholia XML: replacement page
 - validation: 1 deadend, submitted to archive
 
-## 254v REPLACEMENT ##
+## ~~254v REPLACEMENT~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
 - Scholia XML: replacement page
 - validation: yes
 
-## 255r REPLACEMENT ##
+## ~~255r REPLACEMENT~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
