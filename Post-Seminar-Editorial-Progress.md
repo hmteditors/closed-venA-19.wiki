@@ -84,12 +84,12 @@
 - Scholia XML: replacement page
 - validation: yes, one lexmap, few deadends
 
-## 257v REPLACEMENT ##
+## ~~257v~~ REPLACEMENT ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
 - Scholia XML: replacement page
-- validation: 
+- validation: one deadend sigma, submitted to archive
 
 ## 258r ##
 - hard copy: yes
