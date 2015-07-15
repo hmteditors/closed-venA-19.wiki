@@ -91,19 +91,19 @@
 - Scholia XML: replacement page
 - validation: one deadend sigma, submitted to archive
 
-## 258r ##
+## ~~258r~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
 - Scholia XML: yes
-- validation: 
+- validation: yes, byzorthossss
 
-## 258v ##
+## ~~258v~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
 - Scholia XML: yes
-- validation: 
+- validation: yes, byz
 
 ## 259r ##
 - hard copy: yes
