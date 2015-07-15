@@ -70,14 +70,14 @@
 - Scholia XML: replacement page
 - validation: yes, submitted to archive
 
-## 256v REPLACEMENT ##
+## ~~256v REPLACEMENT~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
 - Scholia XML: replacement page
 - validation: yes, byzortho
 
-## 257r REPLACEMENT ##
+## ~~257r REPLACEMENT~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
