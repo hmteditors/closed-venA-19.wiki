@@ -112,9 +112,9 @@
 - Scholia XML: yes 
 - validation: 
 
-## 259v ##
+## ~~259v~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
 - Scholia XML: yes
-- validation: 
+- validation: yes
