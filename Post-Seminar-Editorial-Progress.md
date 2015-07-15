@@ -56,12 +56,12 @@
 - Scholia XML: replacement page
 - validation: yes
 
-## 255v REPLACEMENT ##
+## ~~255v REPLACEMENT~~ ##
 - hard copy: yes
 - Iliad text XML: yes
 - indexing: yes
 - Scholia XML: replacement page
-- validation: 
+- validation: yes, submitted to archive
 
 ## 256r REPLACEMENT ##
 - hard copy: yes
